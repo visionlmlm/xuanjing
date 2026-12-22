@@ -1,0 +1,13 @@
+{
+  "proposal": ["RuleOptimizationAgent", "UnknownAgent", "AlertTriageAgent", "TrafficAnalysisAgent"],
+  "alerts": [
+    {
+      "severity": "medium",
+      "records": [
+        {"timestamp": "2026-08-01T10:04:00Z", "attack": "CLEAN", "confidence": 0.98, "response": {"status_code": 200}},
+        {"timestamp": "2026-08-01T10:00:00Z", "attack": "XSS", "confidence": 0.93, "response": {"status_code": 403}},
+        {"timestamp": "2026-08-01T10:00:45Z", "attack": "SQL注入", "confidence": 0.72, "response": {"status_code": 200}}
+      ]
+    }
+  ]
+}

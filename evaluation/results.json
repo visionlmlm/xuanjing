@@ -1,0 +1,96 @@
+{
+  "report": "eval_report_20260614_013803.json",
+  "dataset": {
+    "kind": "http-params-csv",
+    "n_samples": 5000,
+    "n_attack": 1893,
+    "label_kind": "binary",
+    "sampled": true,
+    "seed": 42,
+    "attack_type_distribution": {
+      "CLEAN": 3107,
+      "SQL注入": 1748,
+      "XSS": 96,
+      "命令注入": 16,
+      "目录穿越": 33
+    }
+  },
+  "labels": [
+    "clean",
+    "attack"
+  ],
+  "rows": "actual",
+  "columns": "predicted",
+  "detectors": {
+    "rules_baseline": {
+      "confusion_matrix": [
+        [
+          3107,
+          0
+        ],
+        [
+          661,
+          1232
+        ]
+      ],
+      "accuracy": 0.8678,
+      "f1_macro": 0.8462
+    },
+    "secbert": {
+      "confusion_matrix": [
+        [
+          3077,
+          30
+        ],
+        [
+          88,
+          1805
+        ]
+      ],
+      "accuracy": 0.9764,
+      "f1_macro": 0.9748
+    },
+    "calibrated_secbert": {
+      "confusion_matrix": [
+        [
+          3069,
+          38
+        ],
+        [
+          73,
+          1820
+        ]
+      ],
+      "accuracy": 0.9778,
+      "f1_macro": 0.9763
+    },
+    "xuanjing_combined(rules+secbert)": {
+      "confusion_matrix": [
+        [
+          3077,
+          30
+        ],
+        [
+          69,
+          1824
+        ]
+      ],
+      "accuracy": 0.9802,
+      "f1_macro": 0.9789
+    },
+    "xuanjing_combined_calibrated(rules+secbert)": {
+      "confusion_matrix": [
+        [
+          3069,
+          38
+        ],
+        [
+          59,
+          1834
+        ]
+      ],
+      "accuracy": 0.9806,
+      "f1_macro": 0.9793
+    }
+  }
+}
